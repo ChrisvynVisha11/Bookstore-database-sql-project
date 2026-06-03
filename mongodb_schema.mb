@@ -1,0 +1,62 @@
+Books
+{
+  '_id': '2',
+  'title': 'The Illuminati',
+  'isbn13': '20049130001',
+  'num_pages': 352,
+  'publication_date': '2004-10-04',
+  'publisher': {
+      'publisher_id': 1967,
+      'publisher_name': 'Thomas Nelson'
+  },
+  'language': {
+      'language_id': 1,
+      'language_code': 'eng',
+      'language_name': 'English'
+  },
+      'authors': [
+          {'author_id': 5049, 'author_name': 'Larry Burkett'}
+          ]
+}
+
+Order
+
+{
+    '_id': '1',
+    'customer_id': '1',
+    'order_date': '2023-06-13 15:20:53',
+    'dest_address_id': 285,
+    'shipping': {
+        'method_id': 3,
+         'method_name': 'Express',
+         'cost': 11.9
+    },
+     'lines': [
+         {'book_id': '8077', 'price': 6.46, 'quantity': 1},
+         {'book_id': '8399', 'price': 7.86, 'quantity': 1}
+    ],
+     'history': [
+         {'status_value': 'Pending Delivery', 'status_date': '2023-06-14 00:44:53'},
+         {'status_value': 'Order Received', 'status_date': '2023-06-14 01:08:53'},
+         {'status_value': 'Delivery In Progress', 'status_date': '2023-06-14 02:56:53'},
+         {'status_value': 'Delivered', 'status_date': '2023-06-14 05:20:53'}
+    ]
+}
+
+Customers
+{
+    '_id': '1',
+    'first_name': 'Ursola',
+    'last_name': 'Purdy',
+    'email': 'upurdy0@cdbaby.com',
+    'addresses': [
+        {'address_id': 285,
+         'status_id': 1,
+         'status_value': 'Active',
+         'street_number': '41745',
+         'street_name': 'Morrow Court',
+         'city': 'Helixi',
+         'country': {'country_id': 42, 'country_name': 'China'}}
+     ]
+}
+
